@@ -10,7 +10,7 @@
     },
     "hidden": 0,
     "meta": {
-      "calculated_at": "2026-11-29T00:26:20.056Z",
+      "calculated_at": "2026-11-29T12:12:54.668Z",
       "period_start": "2026-10-30",
       "period_end": "2026-11-29"
     }
@@ -21,13 +21,13 @@
     "description": "Total number of Commented activities",
     "value": {
       "type": "number",
-      "value": 52128,
+      "value": 52136,
       "format": "integer"
     },
     "hidden": 0,
     "meta": {
       "activity_definition": "commented",
-      "calculated_at": "2026-11-29T00:26:21.653Z"
+      "calculated_at": "2026-11-29T12:12:56.579Z"
     }
   },
   {
@@ -36,13 +36,13 @@
     "description": "Total number of Commit Created activities",
     "value": {
       "type": "number",
-      "value": 45202,
+      "value": 45237,
       "format": "integer"
     },
     "hidden": 0,
     "meta": {
       "activity_definition": "commited",
-      "calculated_at": "2026-11-29T00:26:21.655Z"
+      "calculated_at": "2026-11-29T12:12:56.581Z"
     }
   },
   {
@@ -57,7 +57,7 @@
     "hidden": 0,
     "meta": {
       "activity_definition": "eod_update",
-      "calculated_at": "2026-11-29T00:26:21.657Z"
+      "calculated_at": "2026-11-29T12:12:56.582Z"
     }
   },
   {
@@ -72,7 +72,7 @@
     "hidden": 0,
     "meta": {
       "activity_definition": "issue_assigned",
-      "calculated_at": "2026-11-29T00:26:21.658Z"
+      "calculated_at": "2026-11-29T12:12:56.583Z"
     }
   },
   {
@@ -87,7 +87,7 @@
     "hidden": 0,
     "meta": {
       "activity_definition": "issue_closed",
-      "calculated_at": "2026-11-29T00:26:21.659Z"
+      "calculated_at": "2026-11-29T12:12:56.584Z"
     }
   },
   {
@@ -102,7 +102,7 @@
     "hidden": 0,
     "meta": {
       "activity_definition": "issue_opened",
-      "calculated_at": "2026-11-29T00:26:21.660Z"
+      "calculated_at": "2026-11-29T12:12:56.585Z"
     }
   },
   {
@@ -117,7 +117,7 @@
     "hidden": 0,
     "meta": {
       "activity_definition": "pr_collaborated",
-      "calculated_at": "2026-11-29T00:26:21.662Z"
+      "calculated_at": "2026-11-29T12:12:56.586Z"
     }
   },
   {
@@ -126,13 +126,13 @@
     "description": "Total number of PR Merged activities",
     "value": {
       "type": "number",
-      "value": 11577,
+      "value": 11595,
       "format": "integer"
     },
     "hidden": 0,
     "meta": {
       "activity_definition": "pr_merged",
-      "calculated_at": "2026-11-29T00:26:21.663Z"
+      "calculated_at": "2026-11-29T12:12:56.586Z"
     }
   },
   {
@@ -147,7 +147,7 @@
     "hidden": 0,
     "meta": {
       "activity_definition": "pr_opened",
-      "calculated_at": "2026-11-29T00:26:21.664Z"
+      "calculated_at": "2026-11-29T12:12:56.587Z"
     }
   },
   {
@@ -156,13 +156,13 @@
     "description": "Total number of PR Reviewed activities",
     "value": {
       "type": "number",
-      "value": 35851,
+      "value": 35854,
       "format": "integer"
     },
     "hidden": 0,
     "meta": {
       "activity_definition": "pr_reviewed",
-      "calculated_at": "2026-11-29T00:26:21.665Z"
+      "calculated_at": "2026-11-29T12:12:56.588Z"
     }
   },
   {
@@ -171,15 +171,15 @@
     "description": null,
     "value": {
       "type": "number",
-      "value": 602731303.9647577,
+      "value": 602384478.2233721,
       "unit": "ms",
       "format": "duration"
     },
     "hidden": 0,
     "meta": {
       "source": "github_api",
-      "calculated_at": "2026-11-29T00:26:41.288Z",
-      "pr_count": 11577
+      "calculated_at": "2026-11-29T12:13:10.342Z",
+      "pr_count": 11595
     }
   },
   {
@@ -188,15 +188,15 @@
     "description": null,
     "value": {
       "type": "number",
-      "value": 943779241.3793104,
+      "value": 905399363.6363636,
       "unit": "ms",
       "format": "duration"
     },
     "hidden": 0,
     "meta": {
       "source": "github_api",
-      "calculated_at": "2026-11-29T00:26:41.288Z",
-      "pr_count": 261
+      "calculated_at": "2026-11-29T12:13:10.342Z",
+      "pr_count": 275
     }
   },
   {
@@ -205,15 +205,15 @@
     "description": null,
     "value": {
       "type": "number",
-      "value": 771266137.6146789,
+      "value": 787830821.4285715,
       "unit": "ms",
       "format": "duration"
     },
     "hidden": 0,
     "meta": {
       "source": "github_api",
-      "calculated_at": "2026-11-29T00:26:41.288Z",
-      "pr_count": 109
+      "calculated_at": "2026-11-29T12:13:10.342Z",
+      "pr_count": 112
     }
   },
   {
@@ -222,15 +222,15 @@
     "description": null,
     "value": {
       "type": "number",
-      "value": 735655065.5737705,
+      "value": 729473546.875,
       "unit": "ms",
       "format": "duration"
     },
     "hidden": 0,
     "meta": {
       "source": "github_api",
-      "calculated_at": "2026-11-29T00:26:41.288Z",
-      "pr_count": 61
+      "calculated_at": "2026-11-29T12:13:10.342Z",
+      "pr_count": 64
     }
   },
   {
@@ -239,15 +239,15 @@
     "description": null,
     "value": {
       "type": "number",
-      "value": 529039818.45841783,
+      "value": 529399940.10152286,
       "unit": "ms",
       "format": "duration"
     },
     "hidden": 0,
     "meta": {
       "source": "github_api",
-      "calculated_at": "2026-11-29T00:26:41.288Z",
-      "pr_count": 2958
+      "calculated_at": "2026-11-29T12:13:10.342Z",
+      "pr_count": 2955
     }
   },
   {
@@ -256,15 +256,15 @@
     "description": null,
     "value": {
       "type": "number",
-      "value": 1040095169.8113208,
+      "value": 952615363.6363636,
       "unit": "ms",
       "format": "duration"
     },
     "hidden": 0,
     "meta": {
       "source": "github_api",
-      "calculated_at": "2026-11-29T00:26:41.288Z",
-      "pr_count": 106
+      "calculated_at": "2026-11-29T12:13:10.342Z",
+      "pr_count": 121
     }
   },
   {
@@ -273,15 +273,15 @@
     "description": null,
     "value": {
       "type": "number",
-      "value": 894798053.164557,
+      "value": 890142435.5243351,
       "unit": "ms",
       "format": "duration"
     },
     "hidden": 0,
     "meta": {
       "source": "github_api",
-      "calculated_at": "2026-11-29T00:26:41.288Z",
-      "pr_count": 1975
+      "calculated_at": "2026-11-29T12:13:10.342Z",
+      "pr_count": 1993
     }
   },
   {
@@ -290,12 +290,12 @@
     "description": "Total number of activities",
     "value": {
       "type": "number",
-      "value": 192071,
+      "value": 192135,
       "format": "integer"
     },
     "hidden": 0,
     "meta": {
-      "calculated_at": "2026-11-29T00:26:19.974Z"
+      "calculated_at": "2026-11-29T12:12:54.576Z"
     }
   },
   {
@@ -309,7 +309,7 @@
     },
     "hidden": 0,
     "meta": {
-      "calculated_at": "2026-11-29T00:26:19.971Z"
+      "calculated_at": "2026-11-29T12:12:54.573Z"
     }
   }
 ]
